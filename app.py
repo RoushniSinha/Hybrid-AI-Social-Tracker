@@ -515,19 +515,19 @@ def parse_analysis(analysis_text):
 with st.sidebar:
     st.markdown("## 🛡️ **AI Social Tracker**")
     st.markdown("---")
-    
+
     if client:
         try:
             db = client[DB_NAME]
             total = db.trends.count_documents({})
             st.metric("📊 Total Posts", total)
-            
+
             sentiments = {"Positive": 0, "Negative": 0, "Neutral": 0}
             for t in db.trends.find():
                 s = t.get("sentiment", "Neutral")
                 if s in sentiments:
                     sentiments[s] += 1
-            
+
             if sum(sentiments.values()) > 0:
                 st.markdown("### 🎭 Sentiment Split")
                 for s, c in sentiments.items():
@@ -538,10 +538,23 @@ with st.sidebar:
             st.write("Loading stats...")
     else:
         st.error("⚠️ MongoDB Disconnected")
-    
+
     st.markdown("---")
     st.markdown("### 💡 Tips")
     st.info("Try: #RadhaKrishna, #Jungkook, #AI, #TechNews")
+
+    st.markdown("---")
+    st.markdown("### 📖 **About**")
+    st.markdown("""
+    This app uses AI to analyze social media posts and provide insights on sentiment, trends, and engagement potential.
+
+    **Features:**
+    - Real-time AI analysis
+    - Sentiment detection
+    - Hashtag suggestions
+    - Trend scoring
+    - Cloud storage
+    """)
 
 # --- MAIN CONTENT ---
 st.markdown("# 🛡️ Hybrid AI Social Tracker")
