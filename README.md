@@ -4,6 +4,7 @@ An advanced AI-powered application for real-time analysis of social media posts,
 
 ![Hybrid AI Tracker](https://img.shields.io/badge/Status-Active-brightgreen) ![Python](https://img.shields.io/badge/Python-3.8+-blue) ![Streamlit](https://img.shields.io/badge/Streamlit-1.36+-red) ![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-yellow) ![HuggingFace](https://img.shields.io/badge/HuggingFace-API-orange)
 
+[Link of the website](https://hybrid-ai-social-tracker-jwbbupjmtszegsz6sha8bu.streamlit.app/)
 ## 🌟 Features
 
 - **Real-time AI Analysis**: Powered by Meta's Llama 3.2-1B-Instruct model for comprehensive post analysis
